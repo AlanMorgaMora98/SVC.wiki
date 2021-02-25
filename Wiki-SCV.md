@@ -11,5 +11,10 @@ Requerimientos del sistema
 * -Manejar archivos de imagen y audio
 * -Backend en Linux
 
+ Abreviaciones:
+* BD: Base de datos
+
+
+
 
 
