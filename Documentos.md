@@ -1,1 +1,1 @@
-Documentos que especifican el diseño, los requerimientos, legislaciones y alcance.[DST-01](https://docs.google.com/document/d/1eDBebf4blSr1I8PZhLduAjlk1XnCjDylMDK7xSkeWGE/edit?usp=sharing)
+Documentos que especifican el diseño, los requerimientos, legislaciones y alcance.[DST-01][DST-02](https://docs.google.com/document/d/1p3YGpCmX9r6iNPfKp9FPdHL6uHML5iTZKXItfL3Ul7g/edit?usp=sharing)(https://docs.google.com/document/d/1eDBebf4blSr1I8PZhLduAjlk1XnCjDylMDK7xSkeWGE/edit?usp=sharing)
